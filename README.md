@@ -42,7 +42,7 @@ The analysis covers July 2024 through February 2026 and includes monthly breakdo
 The notebook is designed to run on Kaggle with the original datasets attached. Clone or fork it directly:
 
 ```
-https://www.kaggle.com/[your-username]/[notebook-slug]
+https://www.kaggle.com/code/kamehbwuk/notebook-improved
 ```
 
 To run locally, download the datasets from Kaggle and update the file paths in the notebook.
